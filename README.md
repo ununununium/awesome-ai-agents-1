@@ -71,6 +71,7 @@ Table of Contents:
 - [Domain-Specific AI Agents](#domain-specific-ai-agents)
     - [Financial & Trading Systems](#financial-&-trading-systems) (5)
     - [Educational & Learning Agents](#educational-&-learning-agents) (3)
+    - [Marketing & SEO Agents](#marketing-&-seo-agents) (1)
 - [Gaming & Simulation Agents](#gaming-&-simulation-agents)
     - [Generative Agents Simulation](#generative-agents-simulation) (3)
     - [Virtual Town AI](#virtual-town-ai) (1)
@@ -642,6 +643,10 @@ Table of Contents:
 - [ashishps1/learn-ai-engineering](https://github.com/ashishps1/learn-ai-engineering) (5702 ) - A comprehensive collection of free resources to learn AI, machine learning, large language models, and AI agents from scratch.
 - [microsoft/ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) (67252 Jupyter Notebook) - AI Agents for Beginners is a Microsoft educational course with 10 lessons teaching the fundamentals and practical skills to build AI agents using Azure AI and GitHub models, supported by multi-language resources and community engagement.
 - [rohitg00/ai-engineering-from-scratch](https://github.com/rohitg00/ai-engineering-from-scratch) (32523 Python) - This repository offers a comprehensive, hands-on curriculum (503 lessons across 20 phases) for building AI systems from scratch, covering math to autonomous agents, using Python, TypeScript, Rust, ...
+
+### Marketing & SEO Agents
+
+- [nowork-studio/NotFair](https://github.com/nowork-studio/NotFair) (2924 ) - NotFair is an open-source collection of Claude Code agent skills for SEO, GEO, Google Ads, and Meta Ads, connecting to live data through the Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP for real-time marketing analysis and optimization.
 
 ## Gaming & Simulation Agents
 
